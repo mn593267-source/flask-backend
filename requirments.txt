@@ -1,0 +1,4 @@
+Flask>=2.0
+flask-cors
+requests[socks]>=2.28
+beautifulsoup4
